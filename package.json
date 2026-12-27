@@ -5,7 +5,7 @@
   "description": "Throwaway demo for Dependabot alerts - never deploy",
   "dependencies": {
     "lodash": "4.18.1",
-    "axios": "0.34.0",
+    "axios": "0.36.0",
     "minimist": "1.2.6"
   }
 }
